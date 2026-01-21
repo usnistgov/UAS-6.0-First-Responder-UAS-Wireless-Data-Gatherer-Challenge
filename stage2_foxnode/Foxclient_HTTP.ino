@@ -1,5 +1,5 @@
 /*
- * NIST-PSCR psprizes@nist.gov - UAS 6.0 First Responder UAS Data Gatherer Challenge - "Fox-Node" HTTP IoT Client  
+ * NIST-PSCR psprizes@nist.gov - UAS 6.0 First Responder UAS Data Gatherer Challenge Stage 2 - "Fox-Node" HTTP IoT Client  
  * https://docs.espressif.com/projects/esp-idf/en/latest/esp32s2/index.html
  * https://github.com/espressif/arduino-esp32
  * https://datatracker.ietf.org/doc/html/rfc2616 
